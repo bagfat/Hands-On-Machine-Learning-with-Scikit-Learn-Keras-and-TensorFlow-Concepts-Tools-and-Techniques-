@@ -60,7 +60,7 @@ The content is divided into two main parts as structured in the book.
 
 ### Part II: Neural Networks and Deep Learning
 
-* **[Chapter 10: Introduction to Artificial Neural Networks with Keras](./Chapter_10_Introduction_to_ANN_with_Keras.ipynb)**
+* **[Chapter 10: Introduction to Artificial Neural Networks with Keras](./chapter_10_introduction_to_artificial_neural_networks_with_keras.ipynb)**
     * Introduction to the history of ANNs and the Perceptron. It demonstrates how to build, train, and evaluate Multilayer Perceptrons (MLPs) for classification and regression using the Keras Sequential, Functional, and Subclassing APIs.
 
 * **[Chapter 11: Training Deep Neural Networks](./chapter_11_training_deep_neural_networks.ipynb)**
