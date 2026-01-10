@@ -31,31 +31,31 @@ The content is divided into two main parts as structured in the book.
 
 ### Part I: The Fundamentals of Machine Learning
 
-* **[Chapter 1: The Machine Learning Landscape](./Chapter_01_The_Machine_Learning_Landscape.ipynb)**
+* **[Chapter 1: The Machine Learning Landscape](./chapter_1_the_machine_learning_landscape.ipynb)**
     * An overview of Machine Learning, distinguishing between supervised, unsupervised, and reinforcement learning. It covers the main challenges in ML (e.g., overfitting, underfitting, data mismatch) and the workflow of testing and validation.
 
-* **[Chapter 2: End-to-End Machine Learning Project](./Chapter_02_End_to_End_Machine_Learning_Project.ipynb)**
+* **[Chapter 2: End-to-End Machine Learning Project](./chapter_2_end_to_end_machine_learning_project.ipynb)**
     * A walkthrough of a complete ML project using California Housing data. It covers the entire pipeline: fetching data, EDA (Exploratory Data Analysis), data cleaning, pipeline creation, model selection, fine-tuning, and deployment.
 
-* **[Chapter 3: Classification](./Chapter_03_Classification.ipynb)**
+* **[Chapter 3: Classification](./chapter_3_classification.ipynb)**
     * Focuses on classification tasks using the MNIST dataset. Topics include binary vs. multiclass classification, performance measures (Precision, Recall, F1 Score, ROC Curve), and error analysis.
 
-* **[Chapter 4: Training Models](./Chapter_04_Training_Models.ipynb)**
+* **[Chapter 4: Training Models](./chapter_4_training_models.ipynb)**
     * A deep dive into the math behind training. It covers Linear Regression (Normal Equation, Gradient Descent), Polynomial Regression, Learning Curves (Bias/Variance trade-off), and Regularization (Ridge, Lasso, Elastic Net).
 
-* **[Chapter 5: Support Vector Machines](./Chapter_05_Support_Vector_Machines.ipynb)**
+* **[Chapter 5: Support Vector Machines](./chapter_5_support_vector_machines.ipynb)**
     * Explains SVMs for classification and regression. Key concepts include Large Margin Classification, Soft vs. Hard Margins, and the Kernel Trick (Polynomial, RBF) for nonlinear data.
 
-* **[Chapter 6: Decision Trees](./Chapter_06_Decision_Trees.ipynb)**
+* **[Chapter 6: Decision Trees](./chapter_6_decision_trees.ipynb)**
     * Covers the training and visualization of Decision Trees using the CART algorithm. It discusses Gini Impurity vs. Entropy, regularization hyperparameters, and their instability.
 
-* **[Chapter 7: Ensemble Learning and Random Forests](./Chapter_07_Ensemble_Learning_and_Random_Forests.ipynb)**
+* **[Chapter 7: Ensemble Learning and Random Forests](./chapter_7_ensemble_learning_and_random_forests.ipynb)**
     * Explores how to combine multiple models to improve performance. Techniques include Voting Classifiers, Bagging, Pasting, Random Forests, Boosting (AdaBoost, Gradient Boosting), and Stacking.
 
-* **[Chapter 8: Dimensionality Reduction](./Chapter_08_Dimensionality_Reduction.ipynb)**
+* **[Chapter 8: Dimensionality Reduction](./chapter_8_dimensionality_reduction.ipynb)**
     * Discusses the Curse of Dimensionality. It implements projection techniques like PCA (Principal Component Analysis) and its variants, as well as Manifold Learning techniques like LLE (Locally Linear Embedding).
 
-* **[Chapter 9: Unsupervised Learning Techniques](./Chapter_09_Unsupervised_Learning_Techniques.ipynb)**
+* **[Chapter 9: Unsupervised Learning Techniques](./chapter_9_unsupervised_learning_techniques.ipynb)**
     * Focuses on Clustering (K-Means, DBSCAN) and Density Estimation (Gaussian Mixtures). It also covers anomaly detection and selecting the optimal number of clusters.
 
 ### Part II: Neural Networks and Deep Learning
