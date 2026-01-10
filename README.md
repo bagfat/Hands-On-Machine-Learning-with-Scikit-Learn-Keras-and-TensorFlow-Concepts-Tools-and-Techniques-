@@ -79,7 +79,7 @@ The content is divided into two main parts as structured in the book.
 * **[Chapter 15: Processing Sequences Using RNNs and CNNs](./chapter_15_processing_sequences_using_rnns_and_cnns.ipynb)**
     * Introduction to Recurrent Neural Networks (RNNs) for time series and sequential data. It covers simple RNNs, LSTMs, GRUs, and using 1D Convolutional layers (WaveNet) for sequence processing.
 
-* **[Chapter 16: NLP with RNNs and Attention](./Chapter_16_NLP_with_RNNs_and_Attention.ipynb)**
+* **[Chapter 16: NLP with RNNs and Attention](./chapter_16_natural_language_processing_with_rnns_and_attention.ipynb)**
     * Applies Deep Learning to Natural Language Processing. Topics include Char-RNN, Embeddings, Encoder-Decoder networks for translation, Attention Mechanisms, and the Transformer architecture (BERT, GPT).
 
 * **[Chapter 17: Autoencoders and GANs](./chapter_17_representation_learning_and_generative_learning_using_autoencoders.ipynb)**
