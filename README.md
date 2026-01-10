@@ -84,7 +84,7 @@ The content is divided into two main parts as structured in the book.
 * **[Chapter 17: Autoencoders and GANs](./chapter_17_representation_learning_and_generative_learning_using_autoencoders.ipynb)**
     * Explores representation learning and generative models. It covers Stacked Autoencoders, Denoising/Sparse Autoencoders, Variational Autoencoders (VAEs), and Generative Adversarial Networks (GANs).
 
-* **[Chapter 18: Reinforcement Learning](./Chapter_18_Reinforcement_Learning.ipynb)**
+* **[Chapter 18: Reinforcement Learning](./chapter_18_reinforcement_learning.ipynb)**
     * Introduction to RL concepts (Agents, Environments, Rewards). It covers Policy Gradients, Markov Decision Processes (MDPs), Q-Learning, and Deep Q-Networks (DQN) using the TF-Agents library.
 
 * **[Chapter 19: Training and Deploying TensorFlow Models at Scale](./chapter_19_training_and_deploying_tensorflow_models_at_scale.ipynb)**
