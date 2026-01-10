@@ -63,31 +63,31 @@ The content is divided into two main parts as structured in the book.
 * **[Chapter 10: Introduction to Artificial Neural Networks with Keras](./Chapter_10_Introduction_to_ANN_with_Keras.ipynb)**
     * Introduction to the history of ANNs and the Perceptron. It demonstrates how to build, train, and evaluate Multilayer Perceptrons (MLPs) for classification and regression using the Keras Sequential, Functional, and Subclassing APIs.
 
-* **[Chapter 11: Training Deep Neural Networks](./Chapter_11_Training_Deep_Neural_Networks.ipynb)**
+* **[Chapter 11: Training Deep Neural Networks](./chapter_11_training_deep_neural_networks.ipynb)**
     * Addresses the challenges of deep networks (Vanishing/Exploding Gradients). Solutions covered include Weight Initialization (He/Glorot), Activation Functions (ELU, SELU), Batch Normalization, fast Optimizers, and Regularization (Dropout).
 
-* **[Chapter 12: Custom Models and Training with TensorFlow](./Chapter_12_Custom_Models_and_Training_with_TensorFlow.ipynb)**
+* **[Chapter 12: Custom Models and Training with TensorFlow](./chapter_12_custom_models_and_training_with_tensorflow.ipynb)**
     * A deep dive into TensorFlow's lower-level API. It covers Tensors, custom loss functions, custom metrics, custom layers, and writing custom training loops from scratch using `GradientTape`.
 
-* **[Chapter 13: Loading and Preprocessing Data with TensorFlow](./Chapter_13_Loading_and_Preprocessing_Data.ipynb)**
+* **[Chapter 13: Loading and Preprocessing Data with TensorFlow](./chapter_13_loading_and_preprocessing_data_with_tensorflow.ipynb)**
     * Focuses on the Data API (`tf.data`) for building efficient input pipelines. It covers the TFRecord format, preprocessing layers, and using TensorFlow Datasets (TFDS).
 
-* **[Chapter 14: Deep Computer Vision Using CNNs](./Chapter_14_Deep_Computer_Vision_with_CNNs.ipynb)**
+* **[Chapter 14: Deep Computer Vision Using CNNs](./chapter_14_deep_computer_vision_using_convolutional_neural_networks_v2.ipynb)**
     * Explores Convolutional Neural Networks (CNNs). It covers architecture basics (Conv layers, Pooling) and implements famous architectures (ResNet, GoogLeNet, Xception) for classification, object detection (YOLO), and segmentation.
 
-* **[Chapter 15: Processing Sequences Using RNNs and CNNs](./Chapter_15_Processing_Sequences_RNN_CNN.ipynb)**
+* **[Chapter 15: Processing Sequences Using RNNs and CNNs](./chapter_15_processing_sequences_using_rnns_and_cnns.ipynb)**
     * Introduction to Recurrent Neural Networks (RNNs) for time series and sequential data. It covers simple RNNs, LSTMs, GRUs, and using 1D Convolutional layers (WaveNet) for sequence processing.
 
 * **[Chapter 16: NLP with RNNs and Attention](./Chapter_16_NLP_with_RNNs_and_Attention.ipynb)**
     * Applies Deep Learning to Natural Language Processing. Topics include Char-RNN, Embeddings, Encoder-Decoder networks for translation, Attention Mechanisms, and the Transformer architecture (BERT, GPT).
 
-* **[Chapter 17: Autoencoders and GANs](./Chapter_17_Autoencoders_and_GANs.ipynb)**
+* **[Chapter 17: Autoencoders and GANs](./chapter_17_representation_learning_and_generative_learning_using_autoencoders.ipynb)**
     * Explores representation learning and generative models. It covers Stacked Autoencoders, Denoising/Sparse Autoencoders, Variational Autoencoders (VAEs), and Generative Adversarial Networks (GANs).
 
 * **[Chapter 18: Reinforcement Learning](./Chapter_18_Reinforcement_Learning.ipynb)**
     * Introduction to RL concepts (Agents, Environments, Rewards). It covers Policy Gradients, Markov Decision Processes (MDPs), Q-Learning, and Deep Q-Networks (DQN) using the TF-Agents library.
 
-* **[Chapter 19: Training and Deploying TensorFlow Models at Scale](./Chapter_19_Training_and_Deploying_at_Scale.ipynb)**
+* **[Chapter 19: Training and Deploying TensorFlow Models at Scale](./chapter_19_training_and_deploying_tensorflow_models_at_scale.ipynb)**
     * Focuses on MLOps and production. Topics include TensorFlow Serving, deploying to mobile (TFLite), using GPUs/TPUs, and distributed training strategies.
 
 ---
